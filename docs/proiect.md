@@ -4,7 +4,7 @@
 
 **Edge-Based Intelligent Surveillance and Threat Detection System Using Raspberry Pi**
 
-This project proposes a video-surveillance prototype that processes camera frames locally on a Raspberry Pi 5 and sends only selected event data to the cloud. It will measure object-detection quality, event-rule performance, notification delay, and device resource use. In this project, a “threat” means an observable, configured event; it does not mean a prediction about a person's intent.
+This project proposes a video-surveillance system that processes camera frames locally on a Raspberry Pi 5 and sends only selected event data to the cloud. It will measure object-detection quality, event-rule performance, notification delay, and device resource use. In this project, a “threat” means an observable, configured event; it does not mean a prediction about a person's intent.
 
 ## Context and problem
 
@@ -75,7 +75,7 @@ An event record may contain a random event ID, date/time, event type, temporary 
 
 ## Feasibility, scope, and technical risks
 
-### Included in the prototype
+### Included in the system
 
 - One fixed camera, one Raspberry Pi, and one monitored zone.
 - PIR-triggered capture with a rolling buffer and inference on selected frames.
@@ -90,7 +90,7 @@ An event record may contain a random event ID, date/time, event type, temporary 
 - General classification of “suspicious behaviour” or prediction of intent or crime.
 - Reliable weapon/dangerous-item detection without a dedicated model and dataset.
 - Multiple cameras, certified outdoor installation, guaranteed 24/7 service, or continuous cloud video archiving.
-- Native iOS/Android applications; a responsive PWA is the mobile interface for the prototype
+- Native iOS/Android applications; a responsive PWA is the mobile interface
 
 | Technical risk | Effect | Mitigation |
 |---|---|---|

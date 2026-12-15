@@ -1,8 +1,8 @@
 # Edge-Based Intelligent Surveillance and Threat Detection System Using Raspberry Pi
 
-This bachelor project explores a small, edge-based video-surveillance prototype. A Raspberry Pi 5 processes camera frames locally, detects selected objects, applies explicit zone rules, and synchronizes event records and snapshots with a cloud service.
+This bachelor project explores an edge-based video-surveillance system. A Raspberry Pi 5 processes camera frames locally, detects selected objects, applies explicit zone rules, and synchronizes event records and snapshots with a cloud service.
 
-The system reports observable events, such as a person entering a configured restricted zone. It does not identify a person, infer intent, or establish that a real-world threat has occurred.
+The system reports observable events, such as a person entering a configured restricted zone. 
 
 ## Documentation
 
@@ -13,11 +13,11 @@ The system reports observable events, such as a person entering a configured res
 
 ## Architecture at a glance
 
-PIR motion sensor and Camera Module 3 trigger and supply video to the Raspberry Pi 5. A compact object detector runs locally, optionally using the Raspberry Pi AI HAT+. A tracker and configurable zone rules create events. The Pi stores events locally, signals alarms with an LED and/or buzzer, and synchronizes selected metadata and snapshots to Firebase. A responsive web application/PWA presents the event history and statistics.
+PIR motion sensor and Camera Module 3 trigger and supply video to the Raspberry Pi 5. A compact YOLO object detector runs locally, using the Raspberry Pi AI HAT+. A tracker and configurable zone rules create events. The Pi stores events locally, signals alarms with an LED and/or buzzer, and synchronizes selected metadata and snapshots to Firebase. A responsive web application/PWA presents the event history and statistics and allows the viewing of live footage.
 
 ## Project status
 
-The repository currently contains planning and research documentation. Hardware integration and software implementation have not yet been completed. Setup and run instructions will be added with the working prototype.
+The repository currently contains planning and research documentation.
 
 ## Author and supervisor
 

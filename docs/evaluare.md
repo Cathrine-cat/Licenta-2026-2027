@@ -1,6 +1,6 @@
 # Evaluation Plan
 
-This plan defines what will be measured to demonstrate how the prototype runs on Raspberry Pi 5 and where it has limitations. Targets are initial criteria, not completed results; they will be confirmed or adjusted later on.
+This plan defines what will be measured to demonstrate how the system runs on Raspberry Pi 5 and where it has limitations. Targets are initial criteria, not completed results; they will be confirmed or adjusted later on.
 
 ## Objectives, metrics, and initial criteria
 
